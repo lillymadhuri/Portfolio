@@ -1,0 +1,62 @@
+.navbar{
+position: fixed;
+ top: 0;
+ height: 70px;
+display: flex;
+justify-content: flex-end;
+width: 100%;
+padding: 20px 10px;
+background-color:rgb(21, 20, 20);
+
+}
+.logo {
+ margin-right: 300px;
+  font-size: 50px;
+  font-style: italic;
+  font-weight:bold;
+  color: lightcoral;
+   letter-spacing: 5px; 
+   cursor: pointer; 
+}
+.nav-links{
+  display: flex;
+   margin-right: 250px;
+  flex-direction: row;
+  gap: 50px;  
+  justify-content: center;   
+  color: lightcoral;
+  text-decoration: underline;        
+  color: rgb(69, 67, 67);
+  font-size: 20px;
+  list-style: none;
+
+}
+.nav-links li a {
+  color: lightcoral;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 500;
+  transition: color 0.3s, transform 0.3s;
+}
+  
+  html {
+  scroll-behavior: smooth;
+}
+.contact-btn{
+  margin: right 10px;
+  border-radius: 30px;
+     background-color: lightcoral;
+      display: flex; 
+        align-items: center;
+    gap: 5px;
+   padding: 10px 20px;   
+   font-size: 15px;
+      border: none;
+       cursor: pointer;
+}
+.contact-container{
+  display: flex;
+  justify-content: flex-end;  
+  margin-bottom: 10px; 
+ 
+}

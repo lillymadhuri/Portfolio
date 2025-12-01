@@ -1,0 +1,78 @@
+.contactsection
+{
+   padding-bottom: 60px;
+    text-align: center;
+}
+.contact{
+    text-align: center;
+     margin-top: 30px;
+
+}
+.please{
+    text-align: center;
+
+}
+.contact-form-vertical{
+background-color: black; 
+padding: 60px;  
+  color: lightcoral;
+  border-radius: 30px;
+  padding: 80px 80px;
+ width: 100%;              
+  font-size: 1.1rem;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;  
+  gap: 20px;               
+  margin-top: -60px;
+  align-items: center;   
+    max-width: 90%px;            
+     width: 90%;  
+          
+}
+.submit-btn {
+  background-color:lightcoral;
+   color:white;
+  padding: 15px;
+  padding-bottom: 30px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  
+}
+
+.contact-form-vertical input,
+.contact-form-vertical textarea {
+     text-align: center;
+  padding: 15px;
+  border-radius: 10px;
+  border: none;
+  background-color: #121212;  
+  color: lightcoral;
+  font-size: 1rem;
+  outline: none;
+}
+.contact-form-vertical input::placeholder,
+.contact-form-vertical textarea::placeholder {
+  color: lightcoral;
+}
+.contact-box{
+    text-align: center;
+    
+}
+
+
+
+
+
+
+
+
+
+.submit-btn:hover {
+  background-color: #ff7f7f;
+  transform: translateY(-3px);
+}
